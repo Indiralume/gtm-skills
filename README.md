@@ -94,7 +94,7 @@ Claude Cowork is Anthropic's desktop agent that runs multi-step tasks on your co
 
 Once set up, just ask Claude for what you need — *"help me with positioning"*, *"I need a pricing strategy"* — and the right skill activates.
 
-> **Tip:** The `.claude` folder (which contains the skills) is hidden by default on macOS and Windows. You don't need to see it — just select the main folder and everything works.
+> **Tip:** The skills are in folders at the root of the repository. Just select the main folder and everything works.
 
 </details>
 
@@ -110,9 +110,7 @@ You can use these skills directly in Claude's web interface using Projects. No t
 1. Go to [claude.ai](https://claude.ai) → click **Projects** in the sidebar → **Create a new project**
 2. Open the project → click **Add content** in the project knowledge section
 3. Upload `CLAUDE.md` and `my-gtm-context.md` from the downloaded folder
-4. Upload the skill files you want to use from `.claude/skills/` — each phase has its own folder with a `SKILL.md` file inside (e.g., `.claude/skills/gtm-foundations/SKILL.md`)
-
-> **Tip:** The `.claude` folder is hidden by default. On Mac, press `Cmd + Shift + .` in Finder to show hidden files. On Windows, click **View** → **Show** → **Hidden items** in File Explorer.
+4. Upload the skill files you want to use — each phase has its own folder with a `SKILL.md` file inside (e.g., `gtm-foundations/SKILL.md`)
 
 Start a conversation inside the project and ask for what you need. Claude will use the skills and your product context automatically.
 
@@ -190,7 +188,7 @@ The methodology is designed for a 90-day GTM timeline. With Claude's help, you c
 Perfect. Tell Claude what you've already done (or fill in the "Prior Work" section of `my-gtm-context.md`) and jump to whatever phase you need.
 
 **Can I customize the skills?**
-Absolutely. The skills are just markdown files in `.claude/skills/`. Edit them to match your workflow or methodology.
+Absolutely. The skills are just markdown files — each phase has its own folder with a `SKILL.md` inside (e.g., `gtm-foundations/SKILL.md`). Edit them to match your workflow or methodology.
 
 ---
 
