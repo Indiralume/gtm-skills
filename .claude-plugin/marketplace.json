@@ -1,0 +1,38 @@
+{
+  "name": "gtm-skills",
+  "owner": {
+    "name": "Indira Augusto",
+    "url": "https://github.com/Indiralume"
+  },
+  "description": "12 GTM skills based on the GTM Strategist methodology by Maja Voje. 100 tasks across 12 phases covering the complete go-to-market journey.",
+  "homepage": "https://github.com/Indiralume/gtm-skills",
+  "repository": "https://github.com/Indiralume/gtm-skills",
+  "metadata": {
+    "description": "12 production-ready GTM skills across 12 phases: foundations, intelligence, validation, product, pricing, positioning, launch assets, communication, launch execution, GTM systems, marketing, and sales.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "gtm-strategist",
+      "source": "./",
+      "description": "12 GTM skills based on the GTM Strategist methodology by Maja Voje — foundations, intelligence, validation, product, pricing, positioning, launch assets, communication, launch, GTM systems, marketing, and sales.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Maja Voje"
+      },
+      "keywords": [
+        "gtm",
+        "go-to-market",
+        "marketing",
+        "strategy",
+        "launch",
+        "pricing",
+        "positioning",
+        "sales",
+        "startup",
+        "product-launch"
+      ],
+      "category": "marketing"
+    }
+  ]
+}
